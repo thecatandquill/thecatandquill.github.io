@@ -1,1 +1,192 @@
-{ "categories": [], "items": [] }
+{
+  "categories": [
+    "Cards",
+    "Crocheted Christmas Trees",
+    "Jewelry",
+    "Ornaments"
+  ],
+  "items": [
+    {
+      "src": "images/collection/cards/charles-dickens-linocut-card.JPG",
+      "category": "Cards",
+      "name": "Charles Dickens Linocut Card",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/cards/joust-linocut-card.JPG",
+      "category": "Cards",
+      "name": "Joust Linocut Card",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/cards/meowy-christmas-linocut-card.JPG",
+      "category": "Cards",
+      "name": "Meowy Christmas Linocut Card",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/crocheted-christmas-trees/christmas-trees-1.JPG",
+      "category": "Crocheted Christmas Trees",
+      "name": "Christmas Trees 1",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/crocheted-christmas-trees/christmas-trees-2.JPG",
+      "category": "Crocheted Christmas Trees",
+      "name": "Christmas Trees 2",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/crocheted-christmas-trees/christmas-trees-3.JPG",
+      "category": "Crocheted Christmas Trees",
+      "name": "Christmas Trees 3",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/jewelry/assorted-handbeaded-bracelets.JPG",
+      "category": "Jewelry",
+      "name": "Assorted Handbeaded Bracelets",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/jewelry/elegant-victorian-choker-cream.jpeg",
+      "category": "Jewelry",
+      "name": "Elegant Victorian Choker Cream",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/jewelry/elegant-victorian-choker-grey.jpeg",
+      "category": "Jewelry",
+      "name": "Elegant Victorian Choker Grey",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/jewelry/sunflower-necklace-poinsetta-earrings-snowflake-earrings.JPG",
+      "category": "Jewelry",
+      "name": "Sunflower Necklace Poinsetta Earrings Snowflake Earrings",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/jewelry/viking-chain-mail-necklaces.jpeg",
+      "category": "Jewelry",
+      "name": "Viking Chain Mail Necklaces",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/bird-handpainted-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Bird Handpainted Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/blue-teapot-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Blue Teapot Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/british-teapot-ornament.JPG",
+      "category": "Ornaments",
+      "name": "British Teapot Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/chickens-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Chickens Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/dragon-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Dragon Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/gold-teapot-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Gold Teapot Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/hand-tooled-leather-viking-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Hand Tooled Leather Viking Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/hot-air-balloon-steampunk-ornament.jpeg",
+      "category": "Ornaments",
+      "name": "Hot Air Balloon Steampunk Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/mardi-gras-ornament-blue.JPG",
+      "category": "Ornaments",
+      "name": "Mardi Gras Ornament Blue",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/mardi-gras-ornament-green.JPG",
+      "category": "Ornaments",
+      "name": "Mardi Gras Ornament Green",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/octapus-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Octapus Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/pink-teapot-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Pink Teapot Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/poinsetta-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Poinsetta Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/tall-ship-elissa-ornament.jpg",
+      "category": "Ornaments",
+      "name": "Tall Ship Elissa Ornament",
+      "note": "",
+      "featured": false
+    },
+    {
+      "src": "images/collection/ornaments/teacher-ornament.JPG",
+      "category": "Ornaments",
+      "name": "Teacher Ornament",
+      "note": "",
+      "featured": false
+    }
+  ]
+}
