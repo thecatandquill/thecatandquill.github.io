@@ -1,1 +1,8 @@
-{ "images": [] }
+{
+  "images": [
+    {
+      "src": "images/hero/IMG_3988.jpeg",
+      "alt": "IMG 3988"
+    }
+  ]
+}
