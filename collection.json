@@ -8,6 +8,7 @@
   "items": [
     {
       "src": "images/collection/cards/charles-dickens-linocut-card.JPG",
+      "thumb": "thumbs/cards/charles-dickens-linocut-card.JPG",
       "category": "Cards",
       "name": "Charles Dickens Linocut Card",
       "note": "",
@@ -15,6 +16,7 @@
     },
     {
       "src": "images/collection/cards/joust-linocut-card.JPG",
+      "thumb": "thumbs/cards/joust-linocut-card.JPG",
       "category": "Cards",
       "name": "Joust Linocut Card",
       "note": "",
@@ -22,6 +24,7 @@
     },
     {
       "src": "images/collection/cards/meowy-christmas-linocut-card.JPG",
+      "thumb": "thumbs/cards/meowy-christmas-linocut-card.JPG",
       "category": "Cards",
       "name": "Meowy Christmas Linocut Card",
       "note": "",
@@ -29,6 +32,7 @@
     },
     {
       "src": "images/collection/crocheted-christmas-trees/christmas-trees-1.JPG",
+      "thumb": "thumbs/crocheted-christmas-trees/christmas-trees-1.JPG",
       "category": "Crocheted Christmas Trees",
       "name": "Christmas Trees 1",
       "note": "",
@@ -36,6 +40,7 @@
     },
     {
       "src": "images/collection/crocheted-christmas-trees/christmas-trees-2.JPG",
+      "thumb": "thumbs/crocheted-christmas-trees/christmas-trees-2.JPG",
       "category": "Crocheted Christmas Trees",
       "name": "Christmas Trees 2",
       "note": "",
@@ -43,6 +48,7 @@
     },
     {
       "src": "images/collection/crocheted-christmas-trees/christmas-trees-3.JPG",
+      "thumb": "thumbs/crocheted-christmas-trees/christmas-trees-3.JPG",
       "category": "Crocheted Christmas Trees",
       "name": "Christmas Trees 3",
       "note": "",
@@ -50,6 +56,7 @@
     },
     {
       "src": "images/collection/jewelry/assorted-handbeaded-bracelets.JPG",
+      "thumb": "thumbs/jewelry/assorted-handbeaded-bracelets.JPG",
       "category": "Jewelry",
       "name": "Assorted Handbeaded Bracelets",
       "note": "",
@@ -57,6 +64,7 @@
     },
     {
       "src": "images/collection/jewelry/elegant-victorian-choker-cream.jpeg",
+      "thumb": "thumbs/jewelry/elegant-victorian-choker-cream.jpeg",
       "category": "Jewelry",
       "name": "Elegant Victorian Choker Cream",
       "note": "",
@@ -64,6 +72,7 @@
     },
     {
       "src": "images/collection/jewelry/elegant-victorian-choker-grey.jpeg",
+      "thumb": "thumbs/jewelry/elegant-victorian-choker-grey.jpeg",
       "category": "Jewelry",
       "name": "Elegant Victorian Choker Grey",
       "note": "",
@@ -71,6 +80,7 @@
     },
     {
       "src": "images/collection/jewelry/sunflower-necklace-poinsetta-earrings-snowflake-earrings.JPG",
+      "thumb": "thumbs/jewelry/sunflower-necklace-poinsetta-earrings-snowflake-earrings.JPG",
       "category": "Jewelry",
       "name": "Sunflower Necklace Poinsetta Earrings Snowflake Earrings",
       "note": "",
@@ -78,6 +88,7 @@
     },
     {
       "src": "images/collection/jewelry/viking-chain-mail-necklaces.jpeg",
+      "thumb": "thumbs/jewelry/viking-chain-mail-necklaces.jpeg",
       "category": "Jewelry",
       "name": "Viking Chain Mail Necklaces",
       "note": "",
@@ -85,6 +96,7 @@
     },
     {
       "src": "images/collection/ornaments/bird-handpainted-ornament.JPG",
+      "thumb": "thumbs/ornaments/bird-handpainted-ornament.JPG",
       "category": "Ornaments",
       "name": "Bird Handpainted Ornament",
       "note": "",
@@ -92,6 +104,7 @@
     },
     {
       "src": "images/collection/ornaments/blue-teapot-ornament.JPG",
+      "thumb": "thumbs/ornaments/blue-teapot-ornament.JPG",
       "category": "Ornaments",
       "name": "Blue Teapot Ornament",
       "note": "",
@@ -99,6 +112,7 @@
     },
     {
       "src": "images/collection/ornaments/british-teapot-ornament.JPG",
+      "thumb": "thumbs/ornaments/british-teapot-ornament.JPG",
       "category": "Ornaments",
       "name": "British Teapot Ornament",
       "note": "",
@@ -106,6 +120,7 @@
     },
     {
       "src": "images/collection/ornaments/chickens-ornament.JPG",
+      "thumb": "thumbs/ornaments/chickens-ornament.JPG",
       "category": "Ornaments",
       "name": "Chickens Ornament",
       "note": "",
@@ -113,6 +128,7 @@
     },
     {
       "src": "images/collection/ornaments/dragon-ornament.JPG",
+      "thumb": "thumbs/ornaments/dragon-ornament.JPG",
       "category": "Ornaments",
       "name": "Dragon Ornament",
       "note": "",
@@ -120,6 +136,7 @@
     },
     {
       "src": "images/collection/ornaments/gold-teapot-ornament.JPG",
+      "thumb": "thumbs/ornaments/gold-teapot-ornament.JPG",
       "category": "Ornaments",
       "name": "Gold Teapot Ornament",
       "note": "",
@@ -127,6 +144,7 @@
     },
     {
       "src": "images/collection/ornaments/hand-tooled-leather-viking-ornament.JPG",
+      "thumb": "thumbs/ornaments/hand-tooled-leather-viking-ornament.JPG",
       "category": "Ornaments",
       "name": "Hand Tooled Leather Viking Ornament",
       "note": "",
@@ -134,6 +152,7 @@
     },
     {
       "src": "images/collection/ornaments/hot-air-balloon-steampunk-ornament.jpeg",
+      "thumb": "thumbs/ornaments/hot-air-balloon-steampunk-ornament.jpeg",
       "category": "Ornaments",
       "name": "Hot Air Balloon Steampunk Ornament",
       "note": "",
@@ -141,6 +160,7 @@
     },
     {
       "src": "images/collection/ornaments/mardi-gras-ornament-blue.JPG",
+      "thumb": "thumbs/ornaments/mardi-gras-ornament-blue.JPG",
       "category": "Ornaments",
       "name": "Mardi Gras Ornament Blue",
       "note": "",
@@ -148,6 +168,7 @@
     },
     {
       "src": "images/collection/ornaments/mardi-gras-ornament-green.JPG",
+      "thumb": "thumbs/ornaments/mardi-gras-ornament-green.JPG",
       "category": "Ornaments",
       "name": "Mardi Gras Ornament Green",
       "note": "",
@@ -155,6 +176,7 @@
     },
     {
       "src": "images/collection/ornaments/octapus-ornament.JPG",
+      "thumb": "thumbs/ornaments/octapus-ornament.JPG",
       "category": "Ornaments",
       "name": "Octapus Ornament",
       "note": "",
@@ -162,6 +184,7 @@
     },
     {
       "src": "images/collection/ornaments/pink-teapot-ornament.JPG",
+      "thumb": "thumbs/ornaments/pink-teapot-ornament.JPG",
       "category": "Ornaments",
       "name": "Pink Teapot Ornament",
       "note": "",
@@ -169,6 +192,7 @@
     },
     {
       "src": "images/collection/ornaments/poinsetta-ornament.JPG",
+      "thumb": "thumbs/ornaments/poinsetta-ornament.JPG",
       "category": "Ornaments",
       "name": "Poinsetta Ornament",
       "note": "",
@@ -176,6 +200,7 @@
     },
     {
       "src": "images/collection/ornaments/tall-ship-elissa-ornament.jpg",
+      "thumb": "thumbs/ornaments/tall-ship-elissa-ornament.jpg",
       "category": "Ornaments",
       "name": "Tall Ship Elissa Ornament",
       "note": "",
@@ -183,6 +208,7 @@
     },
     {
       "src": "images/collection/ornaments/teacher-ornament.JPG",
+      "thumb": "thumbs/ornaments/teacher-ornament.JPG",
       "category": "Ornaments",
       "name": "Teacher Ornament",
       "note": "",
