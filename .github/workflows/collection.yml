@@ -2,9 +2,8 @@ name: Update collection
 on:
   push:
     paths:
-      - 'images/collection/**'
-      - 'images/hero/**'
-      - 'scripts/build-collection.js'
+      - 'images/**'
+      - 'scripts/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,13 +12,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock sharp
+      - run: mkdir -p thumbs
+      - run: node scripts/optimize-images.js
       - run: node scripts/build-collection.js
-      - name: Commit collection.json and hero.json if they changed
+      - name: Commit changes
         run: |
-          if [ -n "$(git status --porcelain collection.json hero.json)" ]; then
+          git add -A images thumbs collection.json hero.json
+          if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add collection.json hero.json
-            git commit -m "Update collection and hero data"
+            git commit -m "Optimize images and update site data"
             git push
           fi
