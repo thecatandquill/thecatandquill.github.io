@@ -136,7 +136,7 @@
     .show { grid-template-columns: 1fr; gap: .25rem; }
     nav ul { gap: 1rem; }
     header .wrap { flex-wrap: wrap; }
-    
+
   }
   @media (max-width: 480px) { .brand span { font-size: 1rem; } .brand img { height: 2.25rem; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .slide { transition: none; } }
@@ -153,9 +153,7 @@
       <span>Cat and Quill Crafts</span>
     </a>
     <nav aria-label="Main">
-      <ul>
-        <li><a href="#shop">Our pieces</a></li>
-        <li><a href="#about">About</a></li>
+      <ul>        <li><a href="#about">About</a></li>
         <li><a href="#collection">Collection</a></li>
         <li><a href="#find-us">Find us</a></li>
       </ul>
@@ -173,7 +171,7 @@
         <p>Ornaments, jewelry, crocheted items, and hand-printed cards, made in small batches by us.</p>
         <div class="actions">
           <a class="btn" href="#find-us">See where we’ll be</a>
-          <a class="btn outline" href="#shop">See our pieces</a>
+          <a class="btn outline" href="#collection">See our collection</a>
         </div>
       </div>
       <!-- Photos come from the images/hero folder (see README). Until then, this placeholder shows. -->
@@ -183,34 +181,6 @@
     </div>
   </section>
 
-  <!-- ===== SHOP / OUR PIECES ===== -->
-  <section id="shop">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Our pieces</h2>
-        <p class="muted">Stock changes from show to show.</p>
-      </div>
-      <div class="cats">
-        <!-- To add photos: replace each <div class="photo">…</div> with <img src="images/ornaments.jpg" alt="Describe the piece"> -->
-        <div class="cat">
-          <div class="photo">Photo: ornaments</div>
-          <h3>Ornaments</h3><p>Keepsakes for the tree or a gift tag.</p>
-        </div>
-        <div class="cat">
-          <div class="photo">Photo: jewelry</div>
-          <h3>Jewelry</h3><p>Small-batch earrings, necklaces, and more.</p>
-        </div>
-        <div class="cat">
-          <div class="photo">Photo: crocheted items</div>
-          <h3>Crocheted items</h3><p>Stitched one loop at a time.</p>
-        </div>
-        <div class="cat">
-          <div class="photo">Photo: hand-printed cards</div>
-          <h3>Hand-printed cards</h3><p>Printed by hand, blank inside.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ===== WHO WE ARE ===== -->
   <section class="about" id="about">
