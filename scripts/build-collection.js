@@ -29,8 +29,11 @@ function add(folder, file) {
   const extra = details[key] || {};
   const category = folder ? pretty(folder) : 'More';
   if (!categories.includes(category)) categories.push(category);
+  const rel = folder ? urlPath(folder, file) : urlPath(file);
+  const hasThumb = fs.existsSync(path.join(ROOT, 'thumbs', folder, file));
   items.push({
-    src: 'images/collection/' + (folder ? urlPath(folder, file) : urlPath(file)),
+    src: 'images/collection/' + rel,
+    thumb: hasThumb ? 'thumbs/' + rel : undefined,
     category,
     name: extra.name || pretty(file),
     note: extra.note || '',
